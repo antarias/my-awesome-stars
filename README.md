@@ -27,6 +27,7 @@
 
 ## C++ 
 
+- [jorgegv/jnext](https://github.com/jorgegv/jnext) - A ZX Spectrum Next emulator using VHDL sources as a reference
 - [chris2511/xca](https://github.com/chris2511/xca) - X Certificate and Key management
 
 ## Dockerfile 
